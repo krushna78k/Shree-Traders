@@ -95,7 +95,7 @@ function AddStock({ user, refreshStocks, stocks = [] }) {
 
     <div className="stock-page">
 
-      <div className="add-stock-card">
+      
 
         <h2 className="add-stock-title">
           📦 Add New Stock
@@ -138,7 +138,7 @@ function AddStock({ user, refreshStocks, stocks = [] }) {
 
 
 
-      {/* STOCK LIST */}
+      
 
       <div className="stock-table-card">
 
